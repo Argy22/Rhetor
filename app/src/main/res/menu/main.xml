@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/menuRecordings" android:icon="@drawable/ic_folder" android:title="@string/saved_recordings" app:showAsAction="never" />
+    <item android:id="@+id/menuPunctuation" android:icon="@drawable/ic_r_punct" android:title="@string/spoken_punctuation" app:showAsAction="never" />
+    <item android:id="@+id/menuNumbers" android:icon="@drawable/ic_r_number" android:title="@string/number_style" app:showAsAction="never" />
+    <item android:id="@+id/menuAppLanguage" android:icon="@drawable/ic_r_language" android:title="@string/interface_language" app:showAsAction="never" />
+    <item android:id="@+id/menuQuality" android:icon="@drawable/ic_r_quality" android:title="@string/recording_quality" app:showAsAction="never" />
+    <item android:id="@+id/menuExports" android:icon="@drawable/ic_save" android:title="@string/pending_exports" app:showAsAction="never" />
+    <item android:id="@+id/menuVoice" android:icon="@drawable/ic_keyboard" android:title="@string/voice_enable" app:showAsAction="never" />
+    <item android:id="@+id/menuStt" android:icon="@drawable/ic_mic" android:title="@string/use_as_stt" app:showAsAction="never" />
+    <item android:id="@+id/menuLog" android:icon="@drawable/ic_copy" android:title="@string/copy_log" app:showAsAction="never" />
+    <item android:id="@+id/menuRemove" android:icon="@drawable/ic_r_trash" android:title="@string/remove_models" app:showAsAction="never" />
+    <item android:id="@+id/menuAbout" android:icon="@drawable/ic_r_info" android:title="@string/how_it_works" app:showAsAction="never" />
+    <item android:id="@+id/menuProfile" android:icon="@drawable/ic_r_external" android:title="@string/github_profile" app:showAsAction="never" />
+</menu>

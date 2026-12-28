@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ρήτωρ</string>
+    <string name="app_tagline">Μεταγραφή και υπαγόρευση χωρίς σύνδεση</string>
+
+    <!-- sections -->
+    <string name="section_models">Μοντέλα</string>
+    <string name="section_transcribe">Μεταγραφή</string>
+    <string name="label_language">Γλώσσα</string>
+    <string name="section_transcript">Κείμενο</string>
+
+    <!-- Spoken action names preserve the visible label and clarify its effect. -->
+    <string name="processing_progress">Πρόοδος επεξεργασίας</string>
+    <string name="record_audio">Ηχογράφηση ήχου</string>
+    <string name="stop_recording_description">Διακοπή ηχογράφησης</string>
+    <string name="start_live_description">Έναρξη ζωντανής μεταγραφής</string>
+    <string name="stop_live_description">Διακοπή ζωντανής μεταγραφής</string>
+    <string name="voice_start_description">Έναρξη υπαγόρευσης</string>
+    <string name="voice_stop_description">Διακοπή υπαγόρευσης και εισαγωγή κειμένου</string>
+    <string name="voice_cancel_description">Ακύρωση υπαγόρευσης</string>
+    <string name="voice_keyboard_description">Αλλαγή πληκτρολογίου</string>
+
+    <!-- actions -->
+    <string name="audio_file">Αρχείο ήχου</string>
+    <string name="record">Εγγραφή</string>
+    <string name="stop_recording">Διακοπή</string>
+    <string name="live">Ζωντανά</string>
+    <string name="stop_live">Διακοπή</string>
+    <string name="import_models">Εισαγωγή μοντέλων</string>
+    <string name="save_text">Αποθήκευση κειμένου</string>
+    <string name="copy_text">Αντιγραφή κειμένου</string>
+    <string name="use_as_stt">Χρήση για αναγνώριση ομιλίας στο σύστημα</string>
+    <string name="remove_models">Αφαίρεση μοντέλων</string>
+    <string name="remove_models_message">Να αφαιρεθούν όλα τα παρακάτω γλωσσικά πακέτα;</string>
+    <string name="copy_log">Αντιγραφή αρχείου καταγραφής</string>
+    <string name="enable_models">Ενεργοποίηση μοντέλων</string>
+    <string name="remove">Αφαίρεση</string>
+
+    <!-- empty / progress -->
+    <string name="loading_pack">Φόρτωση %1$s…</string>
+    <string name="importing">Εισαγωγή αρχείων (%1$d)…</string>
+    <string name="empty_state">Εδώ θα εμφανιστεί το κείμενο της μεταγραφής.</string>
+    <string name="copying_audio">Αντιγραφή ήχου…</string>
+    <string name="transcribing">Μεταγραφή…</string>
+    <string name="decoding_audio">Αποκωδικοποίηση ήχου…</string>
+    <string name="preparing_recognition">Ανίχνευση ομιλίας…</string>
+    <string name="waiting_for_models">Αναμονή για τα μοντέλα…</string>
+    <string name="file_progress">%1$d%%</string>
+    <string name="recording">Ηχογράφηση…</string>
+    <string name="recording_empty">Η ηχογράφηση ήταν κενή</string>
+    <string name="live_starting">Έναρξη ζωντανής μεταγραφής…</string>
+    <string name="live_running">Ζωντανά · %1$s</string>
+    <string name="live_detecting">Ανίχνευση</string>
+    <string name="live_silent">Ζωντανά · Δεν έχει ακουστεί ομιλία ακόμη</string>
+    <string name="meta_live">Ζωντανή μεταγραφή</string>
+    <string name="meta_captions">Ζωντανοί υπότιτλοι κατά την εγγραφή. Για πλήρη μεταγραφή επίλεξε Αποθηκευμένες ηχογραφήσεις → Μεταγραφή.</string>
+    <string name="meta_file">%1$s · Αποκωδικοποίηση %2$d ms · Μεταγραφή %3$d ms</string>
+    <string name="meta_local">Η επεξεργασία έγινε στη συσκευή. Δεν μεταφορτώθηκαν δεδομένα.</string>
+
+    <!-- status -->
+    <string name="preparing">Προετοιμασία…</string>
+    <string name="status_done">Ολοκληρώθηκε</string>
+    <string name="status_nothing">Δεν αναγνωρίστηκε ομιλία. Έλεγξε τη γλώσσα και αν ακούγεται ομιλία στο αρχείο.</string>
+    <string name="status_no_packs">Δεν υπάρχουν μοντέλα. Πάτησε «Εισαγωγή μοντέλων».</string>
+    <string name="status_no_models">Χρειάζεται ένα μοντέλο .tzf και το αρχείο silero_vad.onnx.</string>
+    <string name="status_no_vad">Λείπει το απαραίτητο αρχείο silero_vad.onnx.</string>
+    <string name="safe_mode_status">Η αναγνώριση διακόπηκε δύο φορές. Έλεγξε τα μοντέλα ή πάτησε «Ενεργοποίηση μοντέλων» για να συνεχίσεις.</string>
+    <string name="crashed_before">Η προηγούμενη εκτέλεση διακόπηκε στο στάδιο «%1$s».</string>
+    <string name="models_enabled">Τα μοντέλα ενεργοποιήθηκαν. Το επιλεγμένο μοντέλο θα φορτωθεί στην πρώτη χρήση.</string>
+    <string name="models_removed">Τα μοντέλα αφαιρέθηκαν</string>
+    <string name="error_prefix">Σφάλμα · %1$s</string>
+    <string name="mic_denied">Δεν δόθηκε άδεια χρήσης του μικροφώνου</string>
+    <string name="err_no_pack">Δεν έχει εγκατασταθεί μοντέλο</string>
+    <string name="err_safe_mode">Τα μοντέλα απενεργοποιήθηκαν μετά από επανειλημμένες διακοπές. Έλεγξέ τα ή πάτησε «Ενεργοποίηση μοντέλων».</string>
+    <string name="err_session">Δεν ήταν δυνατή η έναρξη της αναγνώρισης ομιλίας</string>
+
+    <!-- results -->
+    <string name="copied">Αντιγράφηκε στο πρόχειρο</string>
+    <string name="log_copied">Το αρχείο καταγραφής αντιγράφηκε στο πρόχειρο</string>
+    <string name="saved">Αποθηκεύτηκε</string>
+    <string name="imported">Αρχεία που εισήχθησαν · %1$d</string>
+    <string name="nothing_to_save">Δεν υπάρχει περιεχόμενο για αποθήκευση</string>
+    <string name="nothing_to_share">Δεν υπάρχει περιεχόμενο για κοινοποίηση</string>
+    <string name="share_transcript">Κοινοποίηση μεταγραφής</string>
+
+    <!-- explainer -->
+    <string name="how_it_works">Πώς λειτουργεί</string>
+    <string name="stt_hint">Ομιλία → Φωνητική εισαγωγή → Ρήτωρ</string>
+    <string name="stt_manual">Σύστημα → Γλώσσα και περιοχή → Ομιλία → Φωνητική εισαγωγή → Ρήτωρ</string>
+    <string name="saved_recordings">Αποθηκευμένες ηχογραφήσεις</string>
+    <string name="no_saved_recordings">Δεν υπάρχουν αποθηκευμένες ηχογραφήσεις</string>
+    <string name="retry_transcription">Μεταγραφή</string>
+    <string name="save_audio">Αποθήκευση αρχείου ήχου</string>
+    <string name="play">Αναπαραγωγή</string>
+    <string name="play_time">%1$s / %2$s</string>
+    <string name="pause">Παύση</string>
+    <string name="recording_quality">Ποιότητα ηχογράφησης</string>
+    <string name="recording_quality_current">Ποιότητα ηχογράφησης · %1$s</string>
+    <string name="quality_small">Μικρό μέγεθος</string>
+    <string name="quality_standard">Κανονική</string>
+    <string name="quality_high">Υψηλή</string>
+    <string name="quality_choice">%1$s · περίπου %2$d MB ανά ώρα</string>
+    <string name="recording_as">Εγγραφή · %1$s…</string>
+    <string name="share_audio">Κοινοποίηση ήχου</string>
+    <string name="delete_recording">Να διαγραφεί η αποθηκευμένη ηχογράφηση;</string>
+    <string name="work_cancelled">Η επεξεργασία ακυρώθηκε όταν η εφαρμογή έπαψε να εμφανίζεται στην οθόνη. Οι ηχογραφήσεις διατηρήθηκαν.</string>
+    <string name="capture_interrupted">Η αλλαγή οθόνης διέκοψε τους ζωντανούς υπότιτλους. Το οριστικό κείμενο αποθηκεύτηκε.</string>
+    <string name="error_audio_kept">%1$s · Ο ήχος διατηρήθηκε στις αποθηκευμένες ηχογραφήσεις.</string>
+    <string name="recording_channel">Ηχογράφηση</string>
+    <string name="recording_notice">Η εγγραφή συνεχίζεται και με σβηστή οθόνη. Πάτησε για να ανοίξεις το «Ρήτωρ».</string>
+    <string name="voice_help">Ενεργοποίησε το «Ρήτωρ – Φωνητική πληκτρολόγηση» στις ρυθμίσεις πληκτρολογίου και επίλεξέ το όταν γράφεις. Πάτησε «Έναρξη» ή ενεργοποίησε την «Αυτόματη έναρξη» από το μενού ⋮ του πληκτρολογίου.</string>
+    <string name="preparing_export">Προετοιμασία αντιγράφου…</string>
+    <string name="export_failed">Η εξαγωγή απέτυχε. Άνοιξε τις «Εκκρεμείς εξαγωγές κειμένου» για να δοκιμάσεις ξανά.</string>
+    <string name="export_snapshot_missing">Το αντίγραφο εξαγωγής δεν είναι διαθέσιμο. Πάτησε ξανά «Αποθήκευση».</string>
+    <string name="result_unsaved">Η αποθήκευση απέτυχε. Αντίγραψε ή εξήγαγε το κείμενο πριν κλείσεις την εφαρμογή ή ξεκινήσεις άλλη εργασία.</string>
+    <string name="capture_stopping">Διακοπή και αποθήκευση…</string>
+    <string name="recording_retained">Ο ήχος αποθηκεύτηκε στη συσκευή. Άνοιξε τις «Αποθηκευμένες ηχογραφήσεις» για μεταγραφή, αποθήκευση ή κοινοποίηση.</string>
+    <string name="invalid_audio_share">Η εφαρμογή δεν έστειλε έγκυρο αρχείο ήχου.</string>
+    <string name="voice_ime_name">Ρήτωρ – Φωνητική πληκτρολόγηση</string>
+    <string name="voice_enable">Ενεργοποίηση φωνητικού πληκτρολογίου και μικροφώνου</string>
+    <string name="voice_setup">Ρυθμίσεις και μοντέλα</string>
+    <string name="voice_options">Επιλογές πληκτρολογίου</string>
+    <string name="voice_space">Διάστημα</string>
+    <string name="voice_enter">Νέα γραμμή</string>
+    <string name="voice_enter_description">Εισαγωγή νέας γραμμής</string>
+    <string name="voice_backspace">Διαγραφή προηγούμενου χαρακτήρα</string>
+    <string name="voice_edit_failed">Το πεδίο δεν δέχτηκε την αλλαγή. Δοκίμασε το κανονικό πληκτρολόγιο.</string>
+    <string name="voice_pending_text">Το κείμενο δεν εισήχθη. Αντίγραψέ το ή πάτησε «Ακύρωση» για να το απορρίψεις.</string>
+    <string name="voice_copy_failed">Η αντιγραφή απέτυχε. Το κείμενο παραμένει εδώ. Πάτησε ξανά «Αντιγραφή».</string>
+    <string name="voice_switch_finishing">Ολοκλήρωση υπαγόρευσης πριν από την αλλαγή πληκτρολογίου… Πάτησε «Ακύρωση» για απόρριψη.</string>
+    <string name="voice_keyboard">Πληκτρολόγιο</string>
+    <string name="voice_start">Έναρξη</string>
+    <string name="voice_stop">Διακοπή</string>
+    <string name="voice_idle">Υπαγόρευση εκτός σύνδεσης. Πάτησε «Έναρξη» για να μιλήσεις.</string>
+    <string name="voice_preparing">Προετοιμασία αναγνώρισης εκτός σύνδεσης…</string>
+    <string name="voice_listening">Σε ακούω. Πάτησε «Διακοπή» για εισαγωγή ή «Ακύρωση» για απόρριψη.</string>
+    <string name="voice_finishing">Ολοκλήρωση… Πάτησε «Ακύρωση» για απόρριψη.</string>
+    <string name="voice_inserted">Το κείμενο εισήχθη. Πάτησε «Έναρξη» για νέα υπαγόρευση.</string>
+    <string name="voice_insert_failed">Το πεδίο δεν δέχτηκε το κείμενο. Πάτησε «Αντιγραφή» πριν φύγεις.</string>
+    <string name="voice_cancelled">Η υπαγόρευση ακυρώθηκε. Δεν εισήχθη κείμενο.</string>
+    <string name="voice_editor_changed">Το πεδίο άλλαξε. Πάτησε ξανά «Έναρξη».</string>
+    <string name="voice_sensitive">Η υπαγόρευση δεν είναι διαθέσιμη σε πεδία κωδικών ή σε μη υποστηριζόμενα πεδία.</string>
+    <string name="voice_permission">Άνοιξε τις ρυθμίσεις και δώσε στην εφαρμογή «Ρήτωρ» άδεια χρήσης του μικροφώνου.</string>
+    <string name="voice_models">Εισήγαγε το επιλεγμένο μοντέλο ομιλίας και το Silero VAD από τις ρυθμίσεις.</string>
+    <string name="voice_no_speech">Δεν αναγνωρίστηκε ομιλία. Πάτησε «Έναρξη» για νέα προσπάθεια.</string>
+    <string name="voice_error">Η αναγνώριση απέτυχε (%1$d). Έλεγξε τις ρυθμίσεις ή δοκίμασε ξανά.</string>
+    <string-array name="voice_languages">
+        <item>Αγγλικά</item>
+        <item>Ελληνικά</item>
+        <item>Αυτόματα</item>
+    </string-array>
+    <string name="export_picker_pending">Ολοκλήρωσε ή ακύρωσε πρώτα την τρέχουσα αποθήκευση.</string>
+    <string name="pending_exports">Εκκρεμείς εξαγωγές κειμένου</string>
+    <string name="no_pending_exports">Δεν υπάρχουν εκκρεμείς εξαγωγές κειμένου.</string>
+    <string name="retry_export">Νέα προσπάθεια αποθήκευσης</string>
+    <string name="delete_export">Να διαγραφεί η εκκρεμής εξαγωγή; Η τελευταία μεταγραφή και οι ηχογραφήσεις θα διατηρηθούν.</string>
+    <string name="dismiss">Απόκρυψη</string>
+    <string name="models_empty_hint">Εισήγαγε ένα μοντέλο για να ξεκινήσεις τη μεταγραφή.</string>
+    <string name="close">Κλείσιμο</string>
+    <string name="auto_detect">Αυτόματη ανίχνευση</string>
+    <string name="vad_ok">Ανίχνευση φωνής έτοιμη</string>
+    <string name="vad_missing">Λείπει το μοντέλο ανίχνευσης φωνής</string>
+    <string name="interface_language">Γλώσσα εφαρμογής</string>
+    <string name="auto_start">Αυτόματη έναρξη</string>
+    <string name="remove_failed">Η διαγραφή της ηχογράφησης απέτυχε.</string>
+    <string name="finish_clip">Ολοκλήρωσε την τρέχουσα εργασία πριν ανοίξεις άλλο αρχείο.</string>
+    <string name="unsupported_pack">Η έκδοση αυτή δεν υποστηρίζει αραβικά μοντέλα.</string>
+    <string name="interface_code">el</string>
+    <string name="ime_cancel">Ακύρωση</string>
+    <string name="ime_search">Αναζήτηση</string>
+    <string name="ime_send">Αποστολή</string>
+    <string name="ime_go">Μετάβαση</string>
+    <string name="ime_next">Επόμενο</string>
+    <string name="ime_previous">Προηγούμενο</string>
+    <string name="ime_done">Τέλος</string>
+    <string name="spoken_punctuation">Φωνητικές εντολές στίξης</string>
+    <string-array name="spoken_options">
+        <item>Απενεργοποιημένες</item>
+        <item>Άμεσες · «τελεία»</item>
+        <item>Με πρόθεμα · «σύμβολο τελεία»</item>
+    </string-array>
+    <string name="menu_title">Μενού</string>
+    <string name="number_style">Μορφή αριθμών</string>
+    <string name="more_models">Λήψη περισσότερων μοντέλων</string>
+    <string name="no_browser">Δεν βρέθηκε εφαρμογή για το άνοιγμα του συνδέσμου.</string>
+    <string name="delete_one">Διαγραφή</string>
+    <string name="delete_all">Διαγραφή όλων</string>
+    <string name="confirm_all">Πλήθος ηχογραφήσεων που θα διαγραφούν οριστικά από την εφαρμογή: %1$d. Τα αντίγραφα που έχεις αποθηκεύσει αλλού θα παραμείνουν. Συνέχεια;</string>
+    <string name="deleting_audio">Διαγραφή ηχογραφήσεων…</string>
+    <string name="deleted_audio">Η διαγραφή ολοκληρώθηκε.</string>
+    <string name="record_list_error">Δεν ήταν δυνατή η ανάγνωση των ηχογραφήσεων.</string>
+    <string name="record_unavailable">Περίμενε να φορτωθούν τα μοντέλα και επίλεξε γλώσσα.</string>
+    <string name="new_recording">Νέα ηχογράφηση</string>
+    <string-array name="number_options">
+        <item>Όπως αναγνωρίστηκαν</item>
+        <item>Ψηφία (1, 2, 3)</item>
+        <item>Λέξεις (ένα, δύο, τρία)</item>
+    </string-array>
+    <string name="choose_pack">Επίλεξε μοντέλο για αφαίρεση ή επαναφορά</string>
+    <string name="restore_pack">Επαναφορά · %1$s</string>
+    <string name="restore_action">Επαναφορά</string>
+    <string name="restore_pack_question">Να επανέλθει το ενσωματωμένο μοντέλο %1$s από την εφαρμογή;</string>
+    <string name="remove_one_pack">Αφαίρεση μοντέλου</string>
+    <string name="confirm_pack">Να αφαιρεθεί μόνο το παρακάτω πακέτο με όλες τις γλώσσες του;\n\n%1$s</string>
+    <string name="last_pack_warning">Για να λειτουργήσει ξανά η αναγνώριση ομιλίας, θα χρειαστεί να επαναφέρεις ή να εισαγάγεις μοντέλο.</string>
+    <string name="remove_all_packs">Αφαίρεση όλων των μοντέλων</string>
+    <string name="updating_packs">Ενημέρωση μοντέλων…</string>
+    <string name="pack_removed">Το μοντέλο αφαιρέθηκε.</string>
+    <string name="pack_restored">Το μοντέλο επανήλθε.</string>
+    <string name="pack_change_failed">Η αλλαγή δεν ολοκληρώθηκε. Έλεγξε τη λίστα μοντέλων.</string>
+    <string name="group_dictation">Υπαγόρευση</string>
+    <string name="group_audio">Ηχογραφήσεις και αρχεία</string>
+    <string name="group_settings">Εφαρμογή και σύστημα</string>
+    <string name="group_help">Βοήθεια</string>
+    <string name="back_menu">Πίσω στο μενού</string>
+    <string name="github_profile">Προφίλ στο GitHub · Argy22</string>
+</resources>

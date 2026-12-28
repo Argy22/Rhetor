@@ -1,0 +1,44 @@
+# Third-party components
+
+1. The engine, built from https://github.com/dkaraush/tinyasr
+   (GPL-3.0-or-later). scripts/build-engine.sh compiles the vendored sources
+   (including local validation patches) for Android arm64 and stages:
+
+     - app/src/main/cpp/prebuilt/arm64-v8a/libtinyasr.a  (the static library)
+     - app/src/full/assets/models/*                    (only for the "full" flavor)
+
+   Source + header live in third_party/tinyasr/ and are never overwritten by
+   an ordinary build. The pinned checkout supplies the model assets.
+
+   The build downloads the pinned model packs or reads them from RHETOR_MODEL_DIR.
+   The "full" APK bundles them. If you redistribute the app, the GPL applies to the
+   combined work; see third_party/tinyasr/LICENSE.
+
+2. Model packs (el.tzf, en-ru-uk.tzf, silero_vad.onnx) — from the same
+   repository. The "small" flavor ships no ASR packs: import them yourself.
+   Both flavors include its small tinylid.bin language-detector model.
+
+3. The tinylid language detector is part of tinyasr since upstream merged it
+   (same repository and license; vendored with it in third_party/tinyasr at
+   revision 39021c5372df3d311c9968583c60331e03ab097b). One local patch: stricter detector header
+   validation in src/lid/mod.rs (rejects zero layer/dimension/language counts).
+
+4. Training data and VAD credit.
+   The model packs were trained primarily on YODAS v3 (ESPnet,
+   https://huggingface.co/datasets/espnet/yodas3), a corpus of
+   Creative Commons-licensed YouTube audio released under CC BY 3.0
+   (https://creativecommons.org/licenses/by/3.0/). See the dataset card for
+   per-source attribution. Voice activity detection uses Silero VAD
+   (https://github.com/snakers4/silero-vad, MIT License).
+
+5. libopus 1.6.1 (https://opus-codec.org, BSD-3-Clause; see
+   third_party/opus/COPYING) encodes recordings as Ogg Opus. Vendored from the
+   release tarball (SHA-256 6ffcb593207be92584df15b32466ed64bbec99109f007c82205f0194572411a1)
+   without its tests, docs, autotools/meson scripts and neural-network
+   sources and weights (unused: only the encoder is built, with DRED/OSCE off).
+
+6. Android libraries: Material Components for Android, AndroidX (Apache-2.0).
+
+Mumli itself, its UI and its Java/JNI glue: Copyright (C) 2026 Mumli
+contributors, GPL-3.0-or-later. The combined work is distributed under
+GPL-3.0; see LICENSE.

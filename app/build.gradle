@@ -1,0 +1,100 @@
+plugins {
+    id 'com.android.application'
+}
+
+tasks.named('preBuild').configure {
+    doFirst {
+        def detector = file('src/main/assets/models/tinylid.bin')
+        if (!detector.isFile() || detector.length() == 0) {
+            throw new GradleException('Missing bundled detector: run scripts/build-engine.sh first')
+        }
+    }
+}
+
+dependencies {
+    implementation 'androidx.activity:activity:1.12.4'
+    implementation 'androidx.core:core:1.17.0'
+    implementation 'com.google.android.material:material:1.14.0'
+}
+
+tasks.register('hostTestClasspath') {
+    dependsOn 'compileSmallDebugJavaWithJavac'
+    doLast {
+        layout.buildDirectory.file("host-test-classpath.txt").get().asFile.text = tasks.named('compileSmallDebugJavaWithJavac').get().classpath.asPath
+    }
+}
+
+android {
+    namespace = 'dev.tinyasr.app'
+    compileSdk 36
+    ndkVersion = '27.0.12077973'
+
+    defaultConfig {
+        applicationId "io.github.argy22.rhetor"
+        minSdk 23
+        targetSdk 36
+        resourceConfigurations += ['en', 'el']
+        versionCode 19
+        versionName "1.0.0"
+        testInstrumentationRunner 'dev.tinyasr.app.SmokeInstrumentation'
+
+        ndk { abiFilters project.hasProperty('testX86') ? 'x86_64' : 'arm64-v8a' }
+    }
+
+    // Owned emulator checks exercise the optimized APK, not only the debug build.
+    testBuildType = project.hasProperty('testX86') ? 'release' : 'debug'
+
+    buildTypes {
+        debug { applicationIdSuffix ".debug" }
+        release {
+            minifyEnabled true
+            shrinkResources = true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            // Emulator test builds only (-PtestX86): keep what the instrumentation test calls directly.
+            if (project.hasProperty('testX86')) proguardFiles 'proguard-test-rules.pro'
+            // Sign locally after inspecting the unsigned fullRelease APK.
+            if (project.hasProperty("testX86")) signingConfig = signingConfigs.debug
+            // Native symbol tables ride in the .aab for Play's crash and ANR reports; installed APKs stay stripped.
+            ndk { debugSymbolLevel 'SYMBOL_TABLE' }
+        }
+    }
+
+    // "small" omits ASR/VAD packs (import them from storage); "full" bundles them.
+    flavorDimensions 'bundle'
+    productFlavors {
+        small {
+            dimension 'bundle'
+            applicationIdSuffix '.small'
+            versionNameSuffix '-small'
+        }
+        full {
+            dimension 'bundle'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    externalNativeBuild {
+        cmake {
+            path = "src/main/cpp/CMakeLists.txt"
+            version = "3.22.1"
+        }
+    }
+
+    // .tzf packs are compressed in the APK (they are copied out on first run anyway, ~22% smaller APK).
+    // tinylid.bin is read straight from the APK and the tiny VAD is not worth compressing: keep both stored.
+    androidResources {
+        generateLocaleConfig = true
+        noCompress 'bin', 'onnx'
+    }
+
+    packaging {
+        jniLibs {
+            // Extract libtinyasr_jni.so to the lib dir; System.loadLibrary finds it there.
+            useLegacyPackaging = true
+        }
+    }
+}

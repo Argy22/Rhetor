@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rhetor</string>
+    <string name="app_tagline">Offline transcription and voice input</string>
+
+    <!-- sections -->
+    <string name="section_models">Models</string>
+    <string name="section_transcribe">Transcribe</string>
+    <string name="label_language">Language</string>
+    <string name="section_transcript">Transcript</string>
+
+    <!-- Spoken action names preserve the visible label and clarify its effect. -->
+    <string name="processing_progress">Processing progress</string>
+    <string name="record_audio">Record audio</string>
+    <string name="stop_recording_description">Stop recording</string>
+    <string name="start_live_description">Start live transcription</string>
+    <string name="stop_live_description">Stop live transcription</string>
+    <string name="voice_start_description">Start dictation</string>
+    <string name="voice_stop_description">Stop dictation and insert text</string>
+    <string name="voice_cancel_description">Cancel dictation</string>
+    <string name="voice_keyboard_description">Switch keyboard</string>
+
+    <!-- actions -->
+    <string name="audio_file">Audio file</string>
+    <string name="record">Record</string>
+    <string name="stop_recording">Stop</string>
+    <string name="live">Live</string>
+    <string name="stop_live">Stop live</string>
+    <string name="import_models">Import models</string>
+    <string name="save_text">Save text</string>
+    <string name="copy_text">Copy text</string>
+    <string name="use_as_stt">Use as system speech recognizer</string>
+    <string name="remove_models">Remove models</string>
+    <string name="remove_models_message">Remove all language packs listed below?</string>
+    <string name="copy_log">Copy log</string>
+    <string name="enable_models">Enable models</string>
+    <string name="remove">Remove</string>
+
+    <!-- empty / progress -->
+    <string name="loading_pack">Loading %1$s…</string>
+    <string name="importing">Importing %1$d file(s)…</string>
+    <string name="empty_state">Your transcript will appear here.</string>
+    <string name="copying_audio">Copying audio…</string>
+    <string name="transcribing">Transcribing…</string>
+    <string name="decoding_audio">Decoding audio…</string>
+    <string name="preparing_recognition">Finding speech…</string>
+    <string name="waiting_for_models">Waiting for models…</string>
+    <string name="file_progress">%1$d%%</string>
+    <string name="recording">Recording…</string>
+    <string name="recording_empty">the recording was empty</string>
+    <string name="live_starting">Starting live…</string>
+    <string name="live_running">live — %1$s</string>
+    <string name="live_detecting">detecting</string>
+    <string name="live_silent">live — heard nothing yet</string>
+    <string name="meta_live">Live transcription</string>
+    <string name="meta_captions">live captions while recording · Saved recordings → Transcribe for the full pass</string>
+    <string name="meta_file">%1$s · decode %2$d ms · transcribe %3$d ms</string>
+    <string name="meta_local">processed on this device · nothing was uploaded</string>
+
+    <!-- status -->
+    <string name="preparing">Preparing…</string>
+    <string name="status_done">Done</string>
+    <string name="status_nothing">Nothing recognized — check the language and that the audio contains speech</string>
+    <string name="status_no_packs">No packs installed — tap Import models</string>
+    <string name="status_no_models">No models — import a .tzf pack and silero_vad.onnx</string>
+    <string name="status_no_vad">silero_vad.onnx is missing — the engine needs it</string>
+    <string name="safe_mode_status">Recognition was interrupted twice, so models are paused. Check the models, or tap Enable models.</string>
+    <string name="crashed_before">The previous run ended during %1$s.</string>
+    <string name="models_enabled">Models enabled — the pack loads on first use</string>
+    <string name="models_removed">Models removed</string>
+    <string name="error_prefix">Error: %1$s</string>
+    <string name="mic_denied">Microphone permission denied</string>
+    <string name="err_no_pack">No model pack installed</string>
+    <string name="err_safe_mode">Models are paused after repeated interruptions — check them or tap Enable models</string>
+    <string name="err_session">The engine could not start the recognizer</string>
+
+    <!-- results -->
+    <string name="copied">Copied to the clipboard</string>
+    <string name="log_copied">Log copied to the clipboard</string>
+    <string name="saved">Saved</string>
+    <string name="imported">Imported %1$d file(s)</string>
+    <string name="nothing_to_save">Nothing to save</string>
+    <string name="nothing_to_share">Nothing to share</string>
+    <string name="share_transcript">Share transcript</string>
+
+    <!-- explainer -->
+    <string name="how_it_works">How it works</string>
+    <string name="stt_hint">Speech → Voice input → Rhetor</string>
+    <string name="stt_manual">System → Language and region → Speech → Voice input → Rhetor</string>
+    <string name="saved_recordings">Saved recordings</string>
+    <string name="no_saved_recordings">No saved recordings</string>
+    <string name="retry_transcription">Transcribe</string>
+    <string name="save_audio">Save audio file</string>
+    <string name="play">Play</string>
+    <string name="play_time">%1$s / %2$s</string>
+    <string name="pause">Pause</string>
+    <string name="recording_quality">Recording quality</string>
+    <string name="recording_quality_current">Recording quality: %1$s</string>
+    <string name="quality_small">Small</string>
+    <string name="quality_standard">Standard</string>
+    <string name="quality_high">High</string>
+    <string name="quality_choice">%1$s · about %2$d MB per hour</string>
+    <string name="recording_as">Recording · %1$s…</string>
+    <string name="share_audio">Share audio</string>
+    <string name="delete_recording">Delete this saved recording?</string>
+    <string name="work_cancelled">Processing cancelled when the app left the screen. Saved recordings are kept.</string>
+    <string name="capture_interrupted">Live captions stopped as the screen changed; their finished text is saved.</string>
+    <string name="error_audio_kept">%1$s — audio kept in Saved recordings</string>
+    <string name="recording_channel">Recording</string>
+    <string name="recording_notice">Keeps recording with the screen off. Tap to open Rhetor.</string>
+    <string name="voice_help">Enable once in Settings, then choose Rhetor Voice Input from the keyboard switcher while editing. Tap Start or enable Auto-start in the keyboard menu.</string>
+    <string name="preparing_export">Preparing a saved copy…</string>
+    <string name="export_failed">Export failed. Open Pending text exports to retry the saved copy.</string>
+    <string name="export_snapshot_missing">The export snapshot is unavailable. Tap Save again.</string>
+    <string name="result_unsaved">Text is only in memory: saving failed. Copy or export it before closing the app or starting another task.</string>
+    <string name="capture_stopping">Stopping and saving…</string>
+    <string name="recording_retained">Audio saved privately. Open Saved recordings to transcribe, save or share it.</string>
+    <string name="invalid_audio_share">This app did not send a valid audio file.</string>
+    <string name="voice_ime_name">Rhetor Voice Input</string>
+    <string name="voice_enable">Enable voice keyboard / microphone</string>
+    <string name="voice_setup">Setup / models</string>
+    <string name="voice_options">Keyboard options</string>
+    <string name="voice_space">Space</string>
+    <string name="voice_enter">Enter</string>
+    <string name="voice_enter_description">Enter: new line</string>
+    <string name="voice_backspace">Backspace</string>
+    <string name="voice_edit_failed">This field could not accept the edit. Try the typing keyboard.</string>
+    <string name="voice_pending_text">Copy this uninserted text, or Cancel to discard it, before continuing.</string>
+    <string name="voice_copy_failed">Could not copy. The text is still here; try Copy again.</string>
+    <string name="voice_switch_finishing">Finishing dictation before switching keyboards… Cancel to discard.</string>
+    <string name="voice_keyboard">Keyboard</string>
+    <string name="voice_start">Start</string>
+    <string name="voice_stop">Stop</string>
+    <string name="voice_idle">Offline dictation. Tap Start to listen.</string>
+    <string name="voice_preparing">Preparing offline recognition…</string>
+    <string name="voice_listening">Listening. Tap Stop to insert, or Cancel to discard.</string>
+    <string name="voice_finishing">Finishing… Cancel to discard.</string>
+    <string name="voice_inserted">Text inserted. Tap Start for another utterance.</string>
+    <string name="voice_insert_failed">The editor rejected the text. Use Copy below before leaving.</string>
+    <string name="voice_cancelled">Cancelled. No text inserted.</string>
+    <string name="voice_editor_changed">Editor changed. Tap Start again.</string>
+    <string name="voice_sensitive">Dictation is disabled in password or unsupported fields.</string>
+    <string name="voice_permission">Open Setup and grant Rhetor microphone permission.</string>
+    <string name="voice_models">Import the selected ASR pack and Silero VAD in Setup.</string>
+    <string name="voice_no_speech">No speech recognized. Tap Start to retry.</string>
+    <string name="voice_error">Recognition failed (%1$d). Check Setup or try again.</string>
+    <string-array name="voice_languages">
+        <item>English</item>
+        <item>Greek</item>
+        <item>Auto</item>
+    </string-array>
+    <string name="export_picker_pending">Finish or cancel the current Save dialog first.</string>
+    <string name="pending_exports">Pending text exports</string>
+    <string name="no_pending_exports">No unfinished text exports.</string>
+    <string name="retry_export">Retry saving</string>
+    <string name="delete_export">Delete this unfinished text export? The last transcript and recordings are unchanged.</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="models_empty_hint">Import a model pack to start transcribing.</string>
+    <string name="close">Close</string>
+    <string name="auto_detect">auto (detect)</string>
+    <string name="vad_ok">VAD ready</string>
+    <string name="vad_missing">VAD missing</string>
+    <string name="interface_language">App language</string>
+    <string name="auto_start">Auto-start</string>
+    <string name="remove_failed">Could not delete the recording.</string>
+    <string name="finish_clip">Finish the current operation before opening another clip.</string>
+    <string name="unsupported_pack">Arabic models are not supported in this edition.</string>
+    <string name="interface_code">en</string>
+    <string name="ime_cancel">Cancel</string>
+    <string name="ime_search">Search</string>
+    <string name="ime_send">Send</string>
+    <string name="ime_go">Go</string>
+    <string name="ime_next">Next</string>
+    <string name="ime_previous">Previous</string>
+    <string name="ime_done">Done</string>
+    <string name="spoken_punctuation">Spoken punctuation</string>
+    <string-array name="spoken_options">
+        <item>Off</item>
+        <item>Direct · “period”</item>
+        <item>With prefix · “symbol period”</item>
+    </string-array>
+    <string name="menu_title">Menu</string>
+    <string name="number_style">Number format</string>
+    <string name="more_models">Download more models</string>
+    <string name="no_browser">No app could open this link.</string>
+    <string name="delete_one">Delete</string>
+    <string name="delete_all">Delete all</string>
+    <string name="confirm_all">Recordings to permanently delete from the app: %1$d. Copies saved elsewhere will remain. Continue?</string>
+    <string name="deleting_audio">Deleting recordings…</string>
+    <string name="deleted_audio">Deletion complete.</string>
+    <string name="record_list_error">Could not read the recordings.</string>
+    <string name="record_unavailable">Wait for the models to load and select a language.</string>
+    <string name="new_recording">New recording</string>
+    <string-array name="number_options">
+        <item>As recognized</item>
+        <item>Digits (1, 2, 3)</item>
+        <item>Words (one, two, three)</item>
+    </string-array>
+    <string name="choose_pack">Choose a model to remove or restore</string>
+    <string name="restore_pack">Restore · %1$s</string>
+    <string name="restore_action">Restore</string>
+    <string name="restore_pack_question">Restore the bundled model %1$s from the app?</string>
+    <string name="remove_one_pack">Remove model</string>
+    <string name="confirm_pack">Remove only this pack and all languages it contains?\n\n%1$s</string>
+    <string name="last_pack_warning">Speech recognition will require restoring or importing a model.</string>
+    <string name="remove_all_packs">Remove all models</string>
+    <string name="updating_packs">Updating models…</string>
+    <string name="pack_removed">Model removed.</string>
+    <string name="pack_restored">Model restored.</string>
+    <string name="pack_change_failed">Could not finish the change. Check the model list.</string>
+    <string name="group_dictation">Dictation</string>
+    <string name="group_audio">Recordings and files</string>
+    <string name="group_settings">App and system</string>
+    <string name="group_help">Help</string>
+    <string name="back_menu">Back to menu</string>
+    <string name="github_profile">GitHub profile · Argy22</string>
+</resources>

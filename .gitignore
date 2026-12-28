@@ -1,0 +1,83 @@
+# Gradle
+.gradle/
+build/
+local.properties
+.kotlin/
+
+# Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+captures/
+
+# Android build outputs
+*.apk
+*.aab
+*.ap_
+*.idsig
+*.dex
+*.class
+output-metadata.json
+
+# Native builds
+.cxx/
+.externalNativeBuild/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+*.o
+*.obj
+
+# Generated TinyASR libraries
+/app/src/main/cpp/prebuilt/*/libtinyasr.a
+
+# Generated speech recognition models
+/app/src/full/assets/models/
+/app/src/main/assets/models/tinylid.bin
+
+# Rust
+/target/
+/native/target/
+
+# Signing keys and credentials
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+key.properties
+keystore.properties
+signing.properties
+secrets.properties
+.env
+.env.*
+google-services.json
+service-account*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Operating system
+.DS_Store
+Thumbs.db
+.directory
+
+# Editors
+.vscode/
+.fleet/
+
+# Gradle Wrapper
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
