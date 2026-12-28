@@ -1,4 +1,5 @@
-## Ρήτωρ 1.0.0
+<details>
+<summary><strong>🇬🇷 Ελληνικά</strong></summary>
 
 Με τον Ρήτορα μπορείτε να υπαγορεύετε κείμενο σε άλλες εφαρμογές Android, να παρακολουθείτε τη μεταγραφή καθώς μιλάτε και να μεταγράφετε αρχεία ήχου. Η αναγνώριση γίνεται στη συσκευή σας, χωρίς σύνδεση στο διαδίκτυο.
 
@@ -14,9 +15,12 @@
 
 [Οδηγίες χρήσης](https://github.com/Argy22/Rhetor/blob/v1.0.0/README.el.md) · [Απόρρητο](https://github.com/Argy22/Rhetor/blob/v1.0.0/PRIVACY.md#ελληνικά)
 
----
+Ο Ρήτωρ αποτελεί ανεξάρτητη παραλλαγή του [Mumli](https://github.com/yshalsager/mumli) και εγκαθίσταται παράλληλα με αυτό. [Πηγαίος κώδικας](https://github.com/Argy22/Rhetor/tree/v1.0.0) · [Οδηγίες μεταγλώττισης](https://github.com/Argy22/Rhetor/blob/v1.0.0/docs/BUILD.md) · [Αλλαγές και συντελεστές](https://github.com/Argy22/Rhetor/blob/v1.0.0/docs/CHANGES.md)
 
-## Rhetor 1.0.0
+</details>
+
+<details>
+<summary><strong>🇬🇧 English</strong></summary>
 
 Dictate into other Android apps, follow a live transcript or transcribe audio files. Speech recognition runs offline on your device.
 
@@ -32,6 +36,6 @@ You can start listening automatically when the voice keyboard opens, choose how 
 
 [User guide](https://github.com/Argy22/Rhetor/blob/v1.0.0/README.en.md) · [Privacy](https://github.com/Argy22/Rhetor/blob/v1.0.0/PRIVACY.md#english)
 
----
-
 Rhetor is an independent fork of [Mumli](https://github.com/yshalsager/mumli) and installs alongside it. [Source code](https://github.com/Argy22/Rhetor/tree/v1.0.0) · [Build guide](https://github.com/Argy22/Rhetor/blob/v1.0.0/docs/BUILD.md) · [Changes and credits](https://github.com/Argy22/Rhetor/blob/v1.0.0/docs/CHANGES.md)
+
+</details>
