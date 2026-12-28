@@ -1,6 +1,6 @@
-<img src="docs/rhetor.png" align="right" width="100" alt="Rhetor">
-
 # Rhetor
+
+<img src="docs/rhetor.png" align="right" width="100" alt="Rhetor">
 
 [Ελληνικά](README.el.md) · [APK downloads](https://github.com/Argy22/Rhetor/releases) · [Build guide](docs/BUILD.md) · [Privacy](PRIVACY.md#english)
 

@@ -1,6 +1,6 @@
-<img src="docs/rhetor.png" align="right" width="100" alt="Ρήτωρ">
-
 # Ρήτωρ
+
+<img src="docs/rhetor.png" align="right" width="100" alt="Ρήτωρ">
 
 [English](README.en.md) · [Λήψεις APK](https://github.com/Argy22/Rhetor/releases) · [Οδηγίες μεταγλώττισης](docs/BUILD.md) · [Απόρρητο](PRIVACY.md#ελληνικά)
 
