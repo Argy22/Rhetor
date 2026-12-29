@@ -2,7 +2,7 @@
 
 <img src="docs/rhetor.png" align="right" width="100" alt="Rhetor">
 
-[Ελληνικά](README.el.md) · [APK downloads](https://github.com/Argy22/Rhetor/releases) · [Build guide](docs/BUILD.md) · [Privacy](PRIVACY.md#english)
+[Ελληνικά](README.el.md) · [Updates](#updates) · [APK downloads](https://github.com/Argy22/Rhetor/releases) · [Build guide](docs/BUILD.md) · [Privacy](PRIVACY.md#english)
 
 **Rhetor** turns Greek and English speech into text on Android. You can dictate into other apps, follow a live transcript as you speak or transcribe audio files.
 
@@ -12,7 +12,7 @@ Speech recognition runs **on your device, without an internet connection**. The 
 
 You will need an **ARM64** device running **Android 6 or later**.
 
-1. Download the signed `Rhetor-1.0.0.apk` from [GitHub Releases](https://github.com/Argy22/Rhetor/releases) and install it.
+1. Download the signed APK from [GitHub Releases](https://github.com/Argy22/Rhetor/releases/latest) and install it.
 2. Open Rhetor and wait for the models to finish installing. If the menus appear in Greek, select **⋮ → Εφαρμογή και σύστημα → Γλώσσα εφαρμογής → English**.
 3. Open **⋮ → App and system → Enable voice keyboard / microphone**. Allow microphone access and enable **Rhetor Voice Input** in Android settings. You can keep your usual keyboard enabled.
 4. Open a note, tap the text field and select Rhetor from the Android keyboard switcher.
@@ -27,6 +27,20 @@ In FUTO Keyboard settings, turn on **Voice Input → Disable built-in voice inpu
 ### Auto-start
 
 To start listening as soon as the voice keyboard appears, enable **⋮ → Auto-start** in the keyboard menu. This option is off by default. If Rhetor is already listening, tap **Cancel** to discard the current dictation and open the menu.
+
+## Updates
+
+Rhetor has no internet permission and does not check for updates itself.
+
+**With [Obtainium](https://obtainium.imranr.dev/)**
+
+<a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22io.github.argy22.rhetor%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FArgy22%2FRhetor%22%2C%22author%22%3A%22Argy22%22%2C%22name%22%3A%22Rhetor%22%7D"><img src="docs/obtainium.png" width="190" alt="Get it on Obtainium"></a>
+
+On your Android device, tap the badge and confirm that you want to add Rhetor. If the link does not open, select **Add app** in Obtainium and paste `https://github.com/Argy22/Rhetor`. Allow Obtainium to send notifications for new releases.
+
+**Without Obtainium**
+
+Download the APK from the [latest release](https://github.com/Argy22/Rhetor/releases/latest), open it and select **Update**. Leave the existing app installed to keep your settings and recordings. For GitHub notifications, open the [repository](https://github.com/Argy22/Rhetor) and select **Watch → Custom → Releases → Apply**.
 
 ## Dictation settings
 
