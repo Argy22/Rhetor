@@ -4,9 +4,13 @@
 
 [Ελληνικά](README.el.md) · [Updates](#updates) · [APK downloads](https://github.com/Argy22/Rhetor/releases) · [Build guide](docs/BUILD.md) · [Privacy](PRIVACY.md#english)
 
+<br>
+
 **Rhetor** turns Greek and English speech into text on Android. You can dictate into other apps, follow a live transcript as you speak or transcribe audio files.
 
 Speech recognition runs **on your device, without an internet connection**. The APK includes the [TinyASR](https://github.com/dkaraush/tinyasr) engine and the models you need to get started.
+
+<br>
 
 ## Screenshots
 
@@ -22,6 +26,8 @@ Speech recognition runs **on your device, without an internet connection**. The 
   <a href="fastlane/metadata/android/en-US/images/phoneScreenshots/52935.png"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/52935.png" width="31%" alt="Contents of the in-app guide"></a>
 </p>
 
+<br>
+
 ## Installation and first dictation
 
 You will need an **ARM64** device running **Android 6 or later**.
@@ -34,13 +40,19 @@ You will need an **ARM64** device running **Android 6 or later**.
 
 With the default punctuation settings, the result should read **“Good morning, how are you?”** In messaging apps, you decide when to send the message.
 
+<br>
+
 ### Using FUTO Keyboard
 
 In FUTO Keyboard settings, turn on **Voice Input → Disable built-in voice input**. If the microphone button opens a different service, select Rhetor from the Android keyboard switcher.
 
+<br>
+
 ### Auto-start
 
 To start listening as soon as the voice keyboard appears, enable **⋮ → Auto-start** in the keyboard menu. This option is off by default. If Rhetor is already listening, tap **Cancel** to discard the current dictation and open the menu.
+
+<br>
 
 ## Updates
 
@@ -56,11 +68,15 @@ On your Android device, tap the badge and confirm that you want to add Rhetor. I
 
 Download the APK from the [latest release](https://github.com/Argy22/Rhetor/releases/latest), open it and select **Update**. Leave the existing app installed to keep your settings and recordings. For GitHub notifications, open the [repository](https://github.com/Argy22/Rhetor) and select **Watch → Custom → Releases → Apply**.
 
+<br>
+
 ## Dictation settings
 
 The interface language is independent of the language you speak. For Greek dictation, we recommend selecting **Greek** manually. Automatic detection may select a different language, particularly for short phrases.
 
 The voice keyboard and **Live** share the same punctuation and number settings. You can access them under **⋮ → Dictation** in the app or directly from the **⋮** menu on the voice keyboard.
+
+<br>
 
 ### Spoken punctuation
 
@@ -74,6 +90,8 @@ If you select **With prefix**, say “symbol” before each command. This lets y
 
 You can also say “exclamation mark”, “semicolon”, “colon”, “ellipsis”, “dash”, “open parenthesis”, “close parenthesis”, “open quote” or “close quote”. Use **“new line”** and **“new paragraph”** to format your text. Say each command in full within a single dictation.
 
+<br>
+
 ### Number format
 
 | Mode | Example |
@@ -84,6 +102,8 @@ You can also say “exclamation mark”, “semicolon”, “colon”, “ellips
 
 Conversion supports whole numbers from **0 to 999** in Greek and English. Greek number words use the neuter form. In Greek, **Digits** may also convert the indefinite article “ένα” to “1”.
 
+<br>
+
 ## Transcription and recordings
 
 - **Live transcription** — Tap **Live** to follow the transcript as you speak. The last few words may change until you tap **Stop**.
@@ -92,11 +112,15 @@ Conversion supports whole numbers from **0 to 999** in Greek and English. Greek 
 
 In **Saved recordings**, you can play, transcribe, export, share or delete a recording. Rhetor asks for confirmation before deleting one or all recordings. Copies saved outside the app remain available.
 
+<br>
+
 ## Managing models
 
 - **Import** — Select **Download more models** below **Import models**. Download the `.tzf.gz` file for your language from GitHub. Return to Rhetor and select **Import models**. You can import the file without extracting it.
 - **Remove** — Open **⋮ → Dictation → Remove models**. Review the languages and filename before confirming. Removing a pack removes all the languages it contains. Other packs and recordings remain available.
 - **Restore** — In the same menu, tap **Restore** next to a bundled pack to restore it offline. For packs you added yourself, use **Import models** again.
+
+<br>
 
 ## Privacy and storage
 
@@ -104,11 +128,15 @@ Rhetor does not request internet access. It may store recordings, the last trans
 
 The application ID is `io.github.argy22.rhetor`. Rhetor installs separately from Mumli and early test builds with a different application ID. Previous recordings remain in the app that created them.
 
+<br>
+
 ## Help and feedback
 
 Open **⋮ → Help → How it works** for detailed instructions and examples. Please review proper names and technical terms carefully, particularly when switching languages within a sentence.
 
 When reporting an issue, please include your Android version, Rhetor version, keyboard and the steps needed to reproduce the problem. You can copy diagnostic information from **⋮ → Help → Copy log**. Remove personal information before sharing any logs. Please avoid sharing private recordings or transcripts.
+
+<br>
 
 ## Credits and license
 
