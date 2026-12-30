@@ -1,0 +1,1 @@
+First stable release of Rhetor. Use offline voice typing, follow a live transcript or transcribe audio files. Customize spoken punctuation, number formatting and automatic listening when the voice keyboard opens.

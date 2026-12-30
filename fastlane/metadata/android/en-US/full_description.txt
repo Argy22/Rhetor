@@ -1,0 +1,13 @@
+Use Rhetor to dictate messages and notes in other Android apps, follow a live transcript as you speak or transcribe an audio file. Greek and English speech models are included.
+
+Speech recognition runs on your device. Rhetor does not request internet access. When you insert text into another app, that app handles it according to its own settings.
+
+• Enable voice typing while keeping your usual keyboard.
+• Choose whether to start listening as soon as the voice keyboard opens.
+• Say “comma” or “question mark” to insert punctuation and choose whether numbers appear as digits or words.
+• Play, transcribe, export or delete your recordings.
+• Import additional models from your device and remove the ones you no longer need.
+
+For short phrases in Greek, select Greek as the recognition language. You can set the interface language separately.
+
+Rhetor is an independent fork of Mumli and uses the TinyASR speech recognition engine.
