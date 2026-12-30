@@ -8,6 +8,20 @@
 
 Speech recognition runs **on your device, without an internet connection**. The APK includes the [TinyASR](https://github.com/dkaraush/tinyasr) engine and the models you need to get started.
 
+## Screenshots
+
+<p align="center">
+  <a href="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" width="31%" alt="Completed English transcript in light mode"></a>
+  <a href="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" width="31%" alt="The same transcript in dark mode"></a>
+  <a href="fastlane/metadata/android/en-US/images/phoneScreenshots/52934.png"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/52934.png" width="31%" alt="Rhetor main menu"></a>
+</p>
+
+<p align="center">
+  <a href="fastlane/metadata/android/en-US/images/phoneScreenshots/52936.png"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/52936.png" width="31%" alt="English voice typing while listening"></a>
+  <a href="fastlane/metadata/android/en-US/images/phoneScreenshots/5.png"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/5.png" width="31%" alt="Voice typing options for auto-start, spoken punctuation and number format"></a>
+  <a href="fastlane/metadata/android/en-US/images/phoneScreenshots/52935.png"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/52935.png" width="31%" alt="Contents of the in-app guide"></a>
+</p>
+
 ## Installation and first dictation
 
 You will need an **ARM64** device running **Android 6 or later**.

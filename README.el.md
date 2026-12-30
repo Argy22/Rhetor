@@ -8,6 +8,20 @@
 
 Η αναγνώριση γίνεται **στη συσκευή σας, χωρίς σύνδεση στο διαδίκτυο**. Το APK περιλαμβάνει τη μηχανή [TinyASR](https://github.com/dkaraush/tinyasr) και τα μοντέλα που χρειάζεστε για να ξεκινήσετε.
 
+## Στιγμιότυπα οθόνης
+
+<p align="center">
+  <a href="fastlane/metadata/android/el-GR/images/phoneScreenshots/1.png"><img src="fastlane/metadata/android/el-GR/images/phoneScreenshots/1.png" width="31%" alt="Ολοκληρωμένη μεταγραφή στα ελληνικά με φωτεινό θέμα"></a>
+  <a href="fastlane/metadata/android/el-GR/images/phoneScreenshots/2.png"><img src="fastlane/metadata/android/el-GR/images/phoneScreenshots/2.png" width="31%" alt="Η ίδια μεταγραφή με σκούρο θέμα"></a>
+  <a href="fastlane/metadata/android/el-GR/images/phoneScreenshots/3.png"><img src="fastlane/metadata/android/el-GR/images/phoneScreenshots/3.png" width="31%" alt="Κεντρικό μενού του Ρήτορα"></a>
+</p>
+
+<p align="center">
+  <a href="fastlane/metadata/android/el-GR/images/phoneScreenshots/4.png"><img src="fastlane/metadata/android/el-GR/images/phoneScreenshots/4.png" width="31%" alt="Ενεργή φωνητική πληκτρολόγηση στα ελληνικά"></a>
+  <a href="fastlane/metadata/android/el-GR/images/phoneScreenshots/5.png"><img src="fastlane/metadata/android/el-GR/images/phoneScreenshots/5.png" width="31%" alt="Ρυθμίσεις αυτόματης έναρξης, στίξης και αριθμών"></a>
+  <a href="fastlane/metadata/android/el-GR/images/phoneScreenshots/6.png"><img src="fastlane/metadata/android/el-GR/images/phoneScreenshots/6.png" width="31%" alt="Περιεχόμενα του οδηγού «Πώς λειτουργεί ο Ρήτωρ»"></a>
+</p>
+
 ## Εγκατάσταση και πρώτη υπαγόρευση
 
 Θα χρειαστείτε συσκευή με **Android 6 ή νεότερη έκδοση** και επεξεργαστή **ARM64**.
