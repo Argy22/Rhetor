@@ -90,6 +90,14 @@ def main():
                     str(ROOT), str(src), cwd=folder)
                 run("git", "checkout", "--quiet", "--detach", commit)
                 run("bash", "scripts/build-engine.sh")
+                rust_lib = src / "app/src/main/cpp/prebuilt/arm64-v8a/libtinyasr.a"
+                print("Rust archive SHA-256:", digest(rust_lib), flush=True)
+                if shutil.which("ar", path=env["PATH"]):
+                    members = subprocess.check_output(["ar", "t", rust_lib], env=env, text=True)
+                    (out / (label + ".members")).write_text(members)
+                    print("Rust objects:", [m for m in members.splitlines()
+                                            if m.startswith("tinyasr")][:4], flush=True)
+                shutil.copyfile(rust_lib, out / (label + ".a"))
                 run("bash", "gradlew", ":app:assembleFullRelease", "--no-build-cache",
                     "--no-configuration-cache", "--no-daemon", "--console=plain")
                 unsigned = src / "app/build/outputs/apk/full/release/app-full-release-unsigned.apk"
@@ -112,6 +120,10 @@ def main():
 
     a = build("first")
     b = build("second-clean")
+    if digest(a.with_suffix(".a")) == digest(b.with_suffix(".a")):
+        print("MATCH: Rust archives")
+    else:
+        print("DIFFER: Rust archives (before JNI linking)")
     ok = compare(a, b)
     original = OUT / "aligned.apk"
     revision = OUT / "revision"

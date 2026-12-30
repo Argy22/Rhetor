@@ -36,14 +36,11 @@ fi
 # The pinned checkout supplies only the model assets.
 
 rustup target add "$target"
-# Keep panic locations stable across checkouts, including roots with spaces.
-# Cargo uses ASCII 31 to separate arguments in CARGO_ENCODED_RUSTFLAGS.
-flags=${CARGO_ENCODED_RUSTFLAGS-}
-if [[ ! -v CARGO_ENCODED_RUSTFLAGS && -n ${RUSTFLAGS:-} ]]; then
-    read -r -a args <<< "${RUSTFLAGS//$'\n'/ }"
-    flags=$(IFS=$'\x1f'; printf '%s' "${args[*]}")
-fi
-export CARGO_ENCODED_RUSTFLAGS="${flags:+$flags$'\x1f'}--remap-path-prefix=$root=."
+# Pass the variable checkout path to rustc only after Cargo has chosen
+# crate metadata and artifact names. Keep caller-provided Rust flags intact.
+export RHETOR_SOURCE_ROOT="$root"
+export RHETOR_OUTER_WRAPPER="${RUSTC_WRAPPER:-${CARGO_BUILD_RUSTC_WRAPPER:-}}"
+export RUSTC_WRAPPER="$root/scripts/rustc-remap.sh"
 CARGO_TARGET_DIR="$root/build/native" cargo build --manifest-path "$root/native/Cargo.toml" \
     --locked --release --target "$target"
 
