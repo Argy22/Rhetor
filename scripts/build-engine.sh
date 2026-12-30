@@ -8,7 +8,7 @@ set -euo pipefail
 
 REV="39021c5372df3d311c9968583c60331e03ab097b"
 
-root="$(cd "$(dirname "$0")/.." && pwd)"
+root="$(cd "$(dirname "$0")/.." && pwd -P)"
 src="$root/build/tinyasr"
 target=aarch64-linux-android
 abi=arm64-v8a
@@ -36,6 +36,14 @@ fi
 # The pinned checkout supplies only the model assets.
 
 rustup target add "$target"
+# Keep panic locations stable across checkouts, including roots with spaces.
+# Cargo uses ASCII 31 to separate arguments in CARGO_ENCODED_RUSTFLAGS.
+flags=${CARGO_ENCODED_RUSTFLAGS-}
+if [[ ! -v CARGO_ENCODED_RUSTFLAGS && -n ${RUSTFLAGS:-} ]]; then
+    read -r -a args <<< "${RUSTFLAGS//$'\n'/ }"
+    flags=$(IFS=$'\x1f'; printf '%s' "${args[*]}")
+fi
+export CARGO_ENCODED_RUSTFLAGS="${flags:+$flags$'\x1f'}--remap-path-prefix=$root=."
 CARGO_TARGET_DIR="$root/build/native" cargo build --manifest-path "$root/native/Cargo.toml" \
     --locked --release --target "$target"
 

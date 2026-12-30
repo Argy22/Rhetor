@@ -1,6 +1,10 @@
 cmake_minimum_required(VERSION 3.22.1)
 project(tinyasr_jni C)
 
+# Map __FILE__ and debug paths for both JNI and the Opus subdirectory.
+get_filename_component(RHETOR_ROOT "${CMAKE_CURRENT_SOURCE_DIR}/../../../.." REALPATH)
+add_compile_options("-ffile-prefix-map=${RHETOR_ROOT}=.")
+
 # Prebuilt Rust static library + header, produced by scripts/build-engine.sh.
 set(TINYASR_DIR ${CMAKE_CURRENT_SOURCE_DIR}/../../../../third_party/tinyasr)
 set(TINYASR_LIB ${CMAKE_CURRENT_SOURCE_DIR}/prebuilt/${ANDROID_ABI}/libtinyasr.a)

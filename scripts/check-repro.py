@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run two clean fullRelease builds. Usage: python3 scripts/check-repro.py [ref]
+"""Run two clean fullRelease builds. Usage: python3 scripts/check-repro.py [ref] (default: HEAD)
 
 Requires Python 3.11+. Uses local Git history, the Android SDK and the normal build dependencies.
 Only build/repro-* is written in this checkout. No release key is required.
@@ -48,7 +48,7 @@ def compare(a, b):
 def main():
     if len(sys.argv) > 2:
         raise SystemExit(__doc__)
-    ref = sys.argv[1] if len(sys.argv) == 2 else "v1.0.0"
+    ref = sys.argv[1] if len(sys.argv) == 2 else "HEAD"
     commit = subprocess.check_output(
         ["git", "rev-parse", "--verify", "--end-of-options", ref + "^{commit}"],
         cwd=ROOT, text=True).strip()
@@ -71,6 +71,8 @@ def main():
     print("Commit:", commit, "\nResults:", out, flush=True)
     for tool in ["java", "rustc", "cargo"]:
         subprocess.run([tool, "--version"], env=env, check=True)
+
+    leaked = []
 
     def build(label):
         apk = out / (label + ".apk")
@@ -97,6 +99,14 @@ def main():
                 stream.flush()
                 print("\n".join(log.read_text(errors="replace").splitlines()[-35:]))
                 raise SystemExit(f"Build failed. See {log}")
+        with zipfile.ZipFile(apk) as archive:
+            native = archive.read("lib/arm64-v8a/libtinyasr_jni.so")
+        print("Native SHA-256:", hashlib.sha256(native).hexdigest())
+        if os.fsencode(src) in native or os.fsencode(src.resolve()) in native:
+            print("CHECKOUT PATH FOUND:", apk.name)
+            leaked.append(label)
+        else:
+            print("No checkout path detected in native library.")
         print(digest(apk), apk.name, flush=True)
         return apk
 
@@ -124,7 +134,7 @@ def main():
             print("Signed APK checksum matches. Install apksigcopier for signature comparison.")
     else:
         print("Skipped signed v1.0.0 comparison.")
-    raise SystemExit(0 if ok else 1)
+    raise SystemExit(0 if ok and not leaked else 1)
 
 
 if __name__ == "__main__":
